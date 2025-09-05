@@ -1,0 +1,4 @@
+# Core dependencies
+psycopg2-binary   # For PostgreSQL connections (later)
+fastapi           # For API layer (later)
+uvicorn           # To run FastAPI (later)
